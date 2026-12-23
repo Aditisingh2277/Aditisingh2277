@@ -17,7 +17,7 @@ I build AI applications and web apps, and practise DSA in C++.
 
 ## 📂 Highlighted Projects
 
-### 🎓 [UniBot (GBPUATbot)](https://github.com/Aditisingh2277/GBPUATbot)
+### 🎓 [GBPUATbot](https://github.com/Aditisingh2277/GBPUATbot)
 **Stack:** Python, LangChain, ChromaDB, Streamlit, Groq
 - RAG chatbot answering questions on admissions, departments and campus life
 - Uses BGE embeddings and shows the source documents for answers
